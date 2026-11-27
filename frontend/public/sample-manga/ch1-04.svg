@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <rect width="800" height="1200" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="752" height="1152" fill="none" stroke="#000" stroke-width="6"/>
+
+  <rect x="44" y="44" width="712" height="440" fill="#FAF7F0" stroke="#000" stroke-width="5"/>
+  <rect x="140" y="140" width="520" height="120" fill="#000"/>
+  <text x="400" y="212" font-family="Arial Black, sans-serif" font-size="34" fill="#FFE600" text-anchor="middle">"ORDER UP."</text>
+  <text x="400" y="360" font-family="monospace" font-size="22" font-weight="700" fill="#000" text-anchor="middle">"That will be $3.50. Card or cash?"</text>
+
+  <rect x="44" y="504" width="712" height="652" fill="#B8FF00" stroke="#000" stroke-width="5"/>
+  <rect x="120" y="680" width="560" height="170" fill="#FFF" stroke="#000" stroke-width="6"/>
+  <text x="400" y="755" font-family="Arial Black, sans-serif" font-size="34" fill="#000" text-anchor="middle">TO BE CONTINUED IN CH. 02</text>
+  <text x="400" y="805" font-family="monospace" font-size="18" font-weight="700" fill="#000" text-anchor="middle">TRY TAP LEFT/RIGHT OR FULLSCREEN MODE!</text>
+  <text x="730" y="1130" font-family="monospace" font-size="20" font-weight="700" fill="#000" text-anchor="end">PAGE 04 / 04</text>
+</svg>
